@@ -39,7 +39,7 @@ Feature: Contact a student through the messaging system in mod_projetvet
       | Summary description                 | Please contact me      |
       | Expected workload (approximately)   | 30                     |
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
     And I open tagselect for "Competencies (2 required minimum)"
     And I select tag "COMM3 - Communiquer en contexte international ou interculturel" in tagselect popup

@@ -50,7 +50,7 @@ Feature: Activity form CRUD operations in mod_projetvet
 
     # Select category using tagselect
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
 
     # Select competences using tagselect
@@ -77,7 +77,7 @@ Feature: Activity form CRUD operations in mod_projetvet
 
     # Select category using tagselect
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
 
     # Select competences using tagselect
@@ -112,7 +112,7 @@ Feature: Activity form CRUD operations in mod_projetvet
 
     # Select category using tagselect
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
 
     # Select competences using tagselect
@@ -153,7 +153,7 @@ Feature: Activity form CRUD operations in mod_projetvet
 
     # Select category using tagselect
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
 
     # Select competences using tagselect
@@ -215,7 +215,7 @@ Feature: Activity form CRUD operations in mod_projetvet
 
     # Select category using tagselect
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
 
     # Select competences using tagselect
@@ -286,7 +286,7 @@ Feature: Activity form CRUD operations in mod_projetvet
 
     # Select category using tagselect
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
 
     # Select competences using tagselect
@@ -350,7 +350,7 @@ Feature: Activity form CRUD operations in mod_projetvet
 
     # Select category using tagselect
     And I open tagselect for "Category"
-    And I select tag "Stage en clinique vétérinaire canine" in tagselect popup
+    And I select tag "Stage en clinique vétérinaire canine (majoritairement)" in tagselect popup
     And I save tags in tagselect popup
 
     # Select competences using tagselect

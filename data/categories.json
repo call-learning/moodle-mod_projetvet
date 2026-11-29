@@ -10,43 +10,71 @@
     "uniqueid": 101,
     "type": "item",
     "parent": 100,
-    "name": "Stage en clinique vétérinaire canine",
+    "name": "Stage en clinique vétérinaire canine (majoritairement)",
     "sortorder": 1
   },
   {
     "uniqueid": 102,
     "type": "item",
     "parent": 100,
-    "name": "Stage en clinique vétérinaire équine",
+    "name": "Stage en clinique vétérinaire équine (majoritairement)",
     "sortorder": 2
   },
   {
-    "uniqueid": 103,
+    "uniqueid": 105,
     "type": "item",
     "parent": 100,
-    "name": "Stage en clinique vétérinaire mixte",
+    "name": "Stage en clinique vétérinaire rurale (majoritairement)",
     "sortorder": 3
   },
   {
     "uniqueid": 104,
     "type": "item",
     "parent": 100,
-    "name": "Stage en clinique vétérinaire NAC",
+    "name": "Stage en clinique vétérinaire NAC (majoritairement)",
     "sortorder": 4
   },
   {
-    "uniqueid": 105,
+    "uniqueid": 103,
     "type": "item",
     "parent": 100,
-    "name": "Stage en clinique vétérinaire rurale",
+    "name": "Stage en clinique vétérinaire mixte",
     "sortorder": 5
+  },
+  {
+    "uniqueid": 110,
+    "type": "heading",
+    "parent": 0,
+    "name": "Autres stages",
+    "sortorder": 2
+  },
+  {
+    "uniqueid": 111,
+    "type": "item",
+    "parent": 110,
+    "name": "Stage dans une structure de recherche",
+    "sortorder": 1
+  },
+  {
+    "uniqueid": 112,
+    "type": "item",
+    "parent": 110,
+    "name": "Stage dans le domaine de la santé publique vétérinaire",
+    "sortorder": 2
+  },
+  {
+    "uniqueid": 113,
+    "type": "item",
+    "parent": 110,
+    "name": "Stage en lien avec la faune sauvage",
+    "sortorder": 3
   },
   {
     "uniqueid": 200,
     "type": "heading",
     "parent": 0,
     "name": "Activités au sein des Chuv de l'EnvA",
-    "sortorder": 2
+    "sortorder": 3
   },
   {
     "uniqueid": 201,
@@ -81,7 +109,7 @@
     "type": "heading",
     "parent": 0,
     "name": "Engagement citoyen, sportif, associatif",
-    "sortorder": 3
+    "sortorder": 4
   },
   {
     "uniqueid": 301,
@@ -108,7 +136,7 @@
     "uniqueid": 304,
     "type": "item",
     "parent": 300,
-    "name": "Activité associative",
+    "name": "Action d'engagement associatif",
     "sortorder": 4
   },
   {
@@ -129,14 +157,14 @@
     "uniqueid": 307,
     "type": "item",
     "parent": 300,
-    "name": "Engagement pédagogique bénévole au service de l'EnvA",
+    "name": "Action d'engagement pédagogique à l'EnvA",
     "sortorder": 7
   },
   {
     "uniqueid": 308,
     "type": "item",
     "parent": 300,
-    "name": "Responsabilité bénévole au service de l'EnvA (conseils, commissions, etc.)",
+    "name": "Action d'engagement institutionnel à l'EnvA (conseils, commissions, etc.)",
     "sortorder": 8
   },
   {
@@ -144,20 +172,20 @@
     "type": "heading",
     "parent": 0,
     "name": "Enseignements complémentaires",
-    "sortorder": 4
+    "sortorder": 5
   },
   {
     "uniqueid": 401,
     "type": "item",
     "parent": 400,
-    "name": "UC libres",
+    "name": "Enseignement complémentaire à l'EnvA (UC libres)",
     "sortorder": 1
   },
   {
     "uniqueid": 402,
     "type": "item",
     "parent": 400,
-    "name": "Congrès",
+    "name": "Participation à un congrès",
     "sortorder": 2
   },
   {
@@ -168,38 +196,52 @@
     "sortorder": 3
   },
   {
+    "uniqueid": 404,
+    "type": "item",
+    "parent": 400,
+    "name": "Enseignement complémentaire hors de l'EnvA",
+    "sortorder": 4
+  },
+  {
     "uniqueid": 500,
     "type": "heading",
     "parent": 0,
     "name": "Emploi valorisable",
-    "sortorder": 5
+    "sortorder": 6
   },
   {
     "uniqueid": 501,
     "type": "item",
     "parent": 500,
-    "name": "ASV",
+    "name": "Emploi d'ASV",
     "sortorder": 1
+  },
+  {
+    "uniqueid": 503,
+    "type": "item",
+    "parent": 500,
+    "name": "Emploi d'ASV avec réalisation d'actes délégués",
+    "sortorder": 2
   },
   {
     "uniqueid": 502,
     "type": "item",
     "parent": 500,
-    "name": "Standardiste / régulateur",
-    "sortorder": 2
+    "name": "Autre activité rémunérée en lien avec le métier vétérinaire",
+    "sortorder": 3
   },
   {
     "uniqueid": 600,
     "type": "heading",
     "parent": 0,
     "name": "Autre",
-    "sortorder": 6
+    "sortorder": 7
   },
   {
     "uniqueid": 601,
     "type": "item",
     "parent": 600,
-    "name": "Autre",
+    "name": "Autre (veiller à la précision de l'intitulé du projet)",
     "sortorder": 1
   }
 ]
